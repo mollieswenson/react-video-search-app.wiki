@@ -1,7 +1,6 @@
 This is a class-based component that renders elements for the entire app, including a search bar, video player, video details and a list of videos. The content is populated from data returned by an API call to YouTube. App's constructor sets the search result to 'surfboards' to populate some content before the user types any input into the search bar.
 
-
-![](images/app.png "Rendered by App component")
+![Components rendered by App](https://github.com/mollieswenson/react-video-search-app/blob/master/img/app.png)
 
 ## Properties
 
