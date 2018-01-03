@@ -6,7 +6,7 @@ This is a class-based component that renders a search bar, which accepts users i
 
 Name   | Type   | Description                      | Initial state State changes at
 ------ | ------ | -------------------------------- | --------------------------------------------------
-`term` | string | Search term entered by the user. | empty string onInputChange(), onSearchTermChange()
+`term` | string | Search term entered by the user. | empty string `onInputChange()`, `onSearchTermChange()`
 
 ## Renders
 
