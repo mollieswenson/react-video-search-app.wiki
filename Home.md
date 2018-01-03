@@ -7,3 +7,5 @@ This wiki documents the React components used in the video search app, including
 ## About the app
 
 I wrote this app as part of a course on React. It makes calls to the YouTube API and updates the search results as the user types. See the [code](https://github.com/mollieswenson/react-video-search-app) on GitHub.
+
+![Components rendered by App](https://github.com/mollieswenson/react-video-search-app/blob/master/img/app.png)
