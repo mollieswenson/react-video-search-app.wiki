@@ -1,5 +1,7 @@
 This is a class-based component that renders a search bar, which accepts users input. The component then makes a call to Youtube API based on what the user enters.
 
+![Rendered by Search Bar component](https://github.com/mollieswenson/react-video-search-app/blob/master/img/search-bar.png)
+
 ## Properties
 
 Name   | Type   | Description                      | Initial state State changes at
