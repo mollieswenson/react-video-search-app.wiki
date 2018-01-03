@@ -1,8 +1,8 @@
-# Introduction
-
 Welcome to the react-video-search-app wiki!
 
-This wiki documents the React components used in a video search app, including property name, type, description, initial state, and state change functions.
+# Introduction
+
+This wiki documents the React components used in the video search app, including property name, type, description, initial state, and state change functions for each component. The class-based App component renders the components for the entire app, and the functional components render just their component. 
 
 ## About the app
 
